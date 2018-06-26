@@ -1,6 +1,6 @@
 Welcome to the getBored wiki!
 
-** 这是一个坑爹的R包制作学习笔记**
+**这是一个坑爹的R包制作学习笔记**
 
 #### 怎么个坑爹法
 
@@ -14,3 +14,5 @@ Welcome to the getBored wiki!
 `dice(c('牛排','炸鸡')) # 当我不知道要吃啥时`
 
 所以你知道这个包为啥叫getBored了吧。
+
+2018.06.26
