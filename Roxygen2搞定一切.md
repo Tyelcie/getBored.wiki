@@ -25,3 +25,9 @@
 `@export`
 
 才能导到`NAMESPACE`里
+
+### 2018.07.06
+
+如果有要导入多个包，就是
+
+`@import pkg1 pkg2`
